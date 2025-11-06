@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MedTrack | Smarter Medication Tracking</title>
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar bordered-section">
+        <div class="logo" aria-label="MedTrack logo"><i class="fa-solid fa-capsules" aria-hidden="true"></i> MedTrack
+        </div>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="#why" class="nav-link">Why</a>
+            <a href="#how" class="nav-link">How it works</a>
+            <a href="#cta" class="nav-link btn-nav-grey">Get the App</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Smarter medication tracking, made simple.</h1>
+            <p>MedTrack helps you stay consistent with your medications — smart reminders, progress tracking, and refill
+                alerts all in one place.</p>
+            <a href="#cta" class="btn btn-primary no-underline">Get the App</a>
+
+            <div class="features-inline centered-features" aria-hidden="false">
+                <div class="feature-pill"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Simple SetUp</div>
+                <div class="feature-pill"><i class="fa-solid fa-bell" aria-hidden="true"></i> Smart Reminder</div>
+                <div class="feature-pill"><i class="fa-solid fa-flask" aria-hidden="true"></i> Refill Alerts</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY (comes BEFORE how) -->
+    <section id="why" class="why-section bordered-section">
+        <div class="container">
+            <h2>Why MedTrack?</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                    <h3 class="why-title">Stay Consistent, Stay Healthy</h3>
+                    <p>MedTrack helps you build medication routines with smart daily reminders so you never miss a dose.
+                    </p>
+                </div>
+                <div class="why-card">
+                    <i class="fa-solid fa-hand-holding-medical" aria-hidden="true"></i>
+                    <h3 class="why-title">Simple, Friendly, and Easy to Use</h3>
+                    <p>Designed for all ages — clean inputs and large touch targets make medication tracking
+                        stress-free.</p>
+                </div>
+                <div class="why-card">
+                    <i class="fa-solid fa-bell" aria-hidden="true"></i>
+                    <h3 class="why-title">Smarter Reminders, Better Results</h3>
+                    <p>Refill alerts, progress streaks, and gentle notifications — everything to help you improve health
+                        outcomes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WATCH VIDEO + HOW IT WORKS (Combined) -->
+    <section class="how-container bordered-section">
+        <div class="container">
+            <div class="watch-pill" role="button" tabindex="0" aria-label="Watch video">
+                <i class="fa-solid fa-play-circle" aria-hidden="true"></i>
+                <span>Watch Video</span>
+            </div>
+
+            <div id="how" class="how-section">
+                <div class="how-header">
+                    <h2 class="how-title">How MedTrack Works</h2>
+                    <p class="how-sub">We’ve made every step simple and delightful.</p>
+                </div>
+
+                <div class="steps-wrapper" aria-hidden="false">
+                    <div class="steps-top">
+                        <div class="step">
+                            <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
+                            <h4>Register</h4>
+                            <p>Start your journey by creating an account or continue as a guest-no stress, no barriers. Your health tracking starts instantly.</p>
+                        </div>
+                        <div class="step">
+                            <i class="fa-solid fa-pills" aria-hidden="true"></i>
+                            <h4>Set Up Your Medication</h4>
+                            <p>Add your medications, dosages and how often you take them. You can also input how many pills you currently have for refill tracking.</p>
+                        </div>
+                        <div class="step">
+                            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                            <h4>Customize Your Reminder</h4>
+                            <p>Choose when you want to be notified — morning, afternoon, night, or custom times. The reminders are gentle and
+                            consistent.</p>
+                        </div>
+                    </div>
+
+                    <div class="steps-bottom">
+                        <div class="step">
+                            <i class="fa-solid fa-bell" aria-hidden="true"></i>
+                            <h4>Stay on Track with Smart Alerts</h4>
+                            <p>Receive timely reminders and log each dose as Taken, Remind Me Later, or Skip. Missed doses trigger smart alerts to keep
+                            you consistent.</p>
+                        </div>
+                        <div class="step">
+                            <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+                            <h4>Track Progress and Refill</h4>
+                            <p>View your medication history, streaks, and refill alerts when your stock runs low. MedTrack keeps you organized and in control.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS (What Users Are Saying) -->
+    <section class="testimonials bordered-section">
+        <div class="container">
+            <h2>What Users Are Saying</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>The app is so easy to use. The buttons are big and clear. Even my mum uses it every day.</p>
+                        <span class="testimonial-name">Rita M., 38 – Caregiver</span>
+                    </div>
+                    <img src="image.jpg" alt="Rita M photo">
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>Sometimes I travel to rural areas with no internet. MedTrack still reminds me at the right time.
+                        </p>
+                        <span class="testimonial-name">Chinedu E., 41 – Field Worker</span>
+                    </div>
+                    <img src="image.jpg" alt="Chinedu E photo">
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>The 'Taken' and 'Remind Me Later' options are so helpful. It gives me control without stress.</p>
+                        <span class="testimonial-name">Tola K., 29 – Software Engineer</span>
+                    </div>
+                    <img src="image2.jpg" alt="Tola">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="cta bordered-section">
+        <div class="container">
+            <h2>Ready to take control of your medication?</h2>
+            <p>Join thousands staying consistent and healthy with MedTrack.</p>
+            <a href="#" class="btn btn-cta">Get the App</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bordered-section">
+        <div class="container footer-content">
+            <div class="footer-main">
+                <div class="logo"><i class="fa-solid fa-capsules" aria-hidden="true"></i> MedTrack</div>
+                <p>MedTrack helps you manage medication schedules, reduce missed doses, and get refill reminders —
+                    simply and securely.</p>
+                <div class="socials" aria-hidden="false">
+                    <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="X / Twitter" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div class="links-col">
+                    <h4 class="footer-heading">Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Download</a>
+                </div>
+                <div class="links-col">
+                    <h4 class="footer-heading">Support</h4>
+                    <a href="#">Help Center</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+<hr>
+        <div class="footer-bottom container">
+            <p>© 2025 MedTrack. All rights reserved</p>
+            <p>Made with ❤️ for healthier days</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
+
